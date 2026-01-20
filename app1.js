@@ -91,5 +91,22 @@
 //   console.log(`The greatest number is : ${c}`)
 // }
 
-let msg = "          A p n   a     "
-console.log(msg.trim())
+// let msg = " Apna "
+// console.log(msg.trim())
+
+
+
+// let password = prompt("Enter your password")
+// console.log(password.trim());
+// console.log(password.trim());
+  //"New string is getting created i.e strings are called immutable
+  // whenever we perform any operation on string new string gets created"
+
+//   let name = "MustAhsin"
+//   console.log(name.toUpperCase()) 
+
+let message = "IUSTCELL"
+let trimmed = message.slice(-2) //7-2
+console.log(trimmed);
+
+//Method chaining//
